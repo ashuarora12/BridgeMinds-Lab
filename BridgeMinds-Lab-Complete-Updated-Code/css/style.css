@@ -580,3 +580,20 @@
 .wsp-title .ws-pay{position:absolute;right:0;bottom:6px;margin:0}
 .wsp-lead,.wsp-list li{text-align:justify;hyphens:auto}
 @media (max-width:520px){.wsp-title .ws-pay{position:static;margin-top:14px}}
+/* Workshop page: Register now buttons */
+.wsp-reg{display:inline-block;margin:0 0 14px;background:#0f2a3c!important;color:#fff!important;padding:15px 28px;font-size:16px;border-radius:6px}
+.ws-sticky{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:850;display:flex;align-items:center;gap:18px;padding:10px 10px 10px 22px;background:#0f2a3c;color:#fff;border-radius:999px;box-shadow:0 10px 30px rgba(15,42,60,.30);text-decoration:none;font:500 15px 'DM Sans',sans-serif;transition:opacity .25s,transform .25s}
+.ws-sticky b{background:#93c5fd;color:#0f2a3c;padding:10px 20px;border-radius:999px;font-weight:700;white-space:nowrap}
+.ws-sticky.hide{opacity:0;pointer-events:none;transform:translate(-50%,16px)}
+.has-ws-sticky .site-footer{padding-bottom:96px}
+#register{scroll-margin:120px;border-radius:8px}
+#register.ws-flash{animation:wsflash 1.4s ease}
+@keyframes wsflash{0%,100%{box-shadow:0 0 0 0 rgba(42,111,219,0)}30%{box-shadow:0 0 0 8px rgba(42,111,219,.35)}}
+@media (max-width:760px){
+ .ws-sticky{left:12px;right:84px;bottom:16px;transform:none;justify-content:center;padding:8px;gap:0}
+ .ws-sticky.hide{transform:translateY(16px)}
+ .ws-sticky-txt{display:none}
+ .ws-sticky b{flex:1;text-align:center;padding:12px 16px;font-size:16px}
+}
+@media (max-width:760px){.wsp-list li{text-align:left}}
+.ws-sticky{border:1px solid rgba(147,197,253,.55)}
