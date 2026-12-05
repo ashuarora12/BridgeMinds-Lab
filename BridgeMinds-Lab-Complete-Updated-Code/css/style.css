@@ -574,3 +574,9 @@
 .wsp-more{margin:18px 0 0;font:400 15px 'DM Sans',sans-serif;color:#3c4a55}
 .wsp-more a{color:#2a6fdb;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:860px){.wsp{grid-template-columns:1fr;gap:32px;padding-top:32px;padding-bottom:48px}.wsp-poster{position:static;max-width:520px}}
+/* Workshop page: Pay Now beside "Workshop"; justified text */
+.wsp-title{position:relative;margin:0 0 20px}
+.wsp-title h1{margin:0}
+.wsp-title .ws-pay{position:absolute;right:0;bottom:6px;margin:0}
+.wsp-lead,.wsp-list li{text-align:justify;hyphens:auto}
+@media (max-width:520px){.wsp-title .ws-pay{position:static;margin-top:14px}}
