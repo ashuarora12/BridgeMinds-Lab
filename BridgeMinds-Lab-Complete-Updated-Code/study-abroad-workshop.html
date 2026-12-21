@@ -13,8 +13,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --blue:#2346ff; --blue-d:#1630c9; --blue-soft:#eef1ff; --yellow:#ffd23f; --pink:#ff6b9a;
-    --ink:#0b1020; --muted:#5a6178; --line:#e6e8f0; --bg:#ffffff; --green:#12a150;
+    --blue:#1f6f6b; --blue-d:#175652; --blue-soft:#e4f1ef; --yellow:#f4c76a; --pink:#f0c7ae;
+    --ink:#0f2a3c; --muted:#5a6178; --line:#e4e2da; --bg:#fbf8f2; --green:#12a150;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -34,9 +34,9 @@
   .lead{font-size:1.15rem;color:var(--muted);max-width:640px}
   .center .lead{margin:0 auto}
 
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--blue);color:#fff;font-weight:800;font-size:1.08rem;text-decoration:none;padding:18px 34px;border-radius:14px;transition:transform .15s,background .15s;box-shadow:0 10px 24px rgba(35,70,255,.28)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--blue);color:#fff;font-weight:800;font-size:1.08rem;text-decoration:none;padding:18px 34px;border-radius:14px;transition:transform .15s,background .15s;box-shadow:0 10px 24px rgba(31,111,107,.28)}
   .btn:hover{background:var(--blue-d);transform:translateY(-2px)}
-  .btn.y{background:var(--yellow);color:var(--ink);box-shadow:0 10px 24px rgba(255,210,63,.35)}
+  .btn.y{background:var(--yellow);color:var(--ink);box-shadow:0 10px 24px rgba(244,199,106,.35)}
   .btn.full{width:100%}
   .arrow{display:inline-block;transition:transform .15s}
   .btn:hover .arrow{transform:translateX(4px)}
@@ -48,7 +48,7 @@
   .logo span{color:var(--blue)}
 
   /* hero: left text, right registration */
-  .hero{padding:36px 0 80px;position:relative;background:linear-gradient(180deg,#fff 0%,var(--blue-soft) 100%)}
+  .hero{padding:36px 0 80px;position:relative;background:linear-gradient(180deg,#fbf8f2 0%,var(--blue-soft) 100%)}
   .hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);grid-template-areas:"text ticket" "hosts ticket";gap:0 56px;align-items:center}
   .hero-text{grid-area:text;align-self:end}.hosts-wrap{grid-area:hosts;align-self:start}.hero .ticket{grid-area:ticket}
   .hero h1{font-size:clamp(2.3rem,4.6vw,3.9rem)}
@@ -92,7 +92,7 @@
   .ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:46px;text-align:left}
   .col{border-radius:26px;padding:32px}
   .col.before{background:#f5f6f9}
-  .col.after{background:var(--blue);color:#fff}
+  .col.after{background:var(--ink);color:#fff}
   .col h3{display:flex;align-items:center;gap:10px;margin-bottom:18px;font-size:1.35rem}
   .col ul{list-style:none;display:grid;gap:14px}
   .col li{display:flex;gap:12px;font-weight:500}
@@ -109,9 +109,9 @@
   .tile p{color:var(--muted);margin-top:8px}
   .t1{grid-column:span 3}.t2{grid-column:span 3}.t3{grid-column:span 2}.t4{grid-column:span 2}.t5{grid-column:span 2;background:var(--ink);color:#fff}
   .t5 p{color:#b5bbd0}
-  .t1 .em{background:#fff4cc}.t2 .em{background:#ffe3ec}.t3 .em{background:#e2f6ea}.t4 .em{background:#e6ebff}.t5 .em{background:var(--yellow)}
-  .num{position:absolute;top:22px;right:26px;font-weight:800;font-size:2.6rem;color:#eef0f6;letter-spacing:-.05em}
-  .t5 .num{color:#1d2440}
+  .t1 .em{background:#fdf0d3}.t2 .em{background:#fbe6da}.t3 .em{background:#e2f6ea}.t4 .em{background:#e4f1ef}.t5 .em{background:var(--yellow)}
+  .num{position:absolute;top:22px;right:26px;font-weight:800;font-size:2.6rem;color:#eef3f2;letter-spacing:-.05em}
+  .t5 .num{color:#1d3d52}
 
   /* speakers */
   .sp{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
@@ -140,9 +140,9 @@
   details p{margin-top:10px;color:var(--muted)}
 
   /* final */
-  .final-box{background:var(--blue);color:#fff;border-radius:36px;padding:64px 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+  .final-box{background:var(--ink);color:#fff;border-radius:36px;padding:64px 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;overflow:hidden}
   .final-box h2{color:#fff}
-  .final-box .lead{color:#d6ddff}
+  .final-box .lead{color:#cfe6e2}
   .final-box ul{list-style:none;margin-top:22px;display:grid;gap:10px;font-weight:600}
   .final-box li::before{content:"✓";display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--yellow);color:var(--ink);align-items:center;justify-content:center;font-size:.8rem;font-weight:800;margin-right:10px}
   .final-box .ticket{color:var(--ink)}
@@ -151,7 +151,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
   footer a{text-decoration:none;font-weight:600;color:var(--ink)}
 
-  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(11,16,32,.08);padding:12px 0;transform:translateY(110%);transition:transform .3s}
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fbf8f2;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(11,16,32,.08);padding:12px 0;transform:translateY(110%);transition:transform .3s}
   .sticky.show{transform:none}
   .sticky .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
   .sticky .t{font-weight:800;font-size:.95rem;line-height:1.3}
@@ -196,7 +196,7 @@ src="https://www.facebook.com/tr?id=2831514833910806&ev=PageView&noscript=1"
 <body>
 
 <div class="topbar">🎓 Live online · Sunday, 27 December · <b>Seats at <span data-price></span></b> · Limited seats</div>
-<nav><div class="wrap"><a class="logo" href="/" aria-label="BridgeMinds Lab home"><svg viewBox="2 10 96 58" aria-hidden="true"><path d="M8 62 A42 42 0 0 1 35.63 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><path d="M92 62 A42 42 0 0 0 64.37 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><circle cx="50" cy="19" r="6" fill="#2a6fdb"/><path d="M50 30 L77 40.5 L50 51 L23 40.5 Z" fill="#2a6fdb"/><path d="M35 45 L35 55 Q50 62.5 65 55 L65 45" fill="#2a6fdb"/><path d="M77 40.5 L77 55" stroke="#0f2a3c" stroke-width="2.4"/><circle cx="77" cy="57.5" r="3" fill="#0f2a3c"/></svg><span style="color:var(--ink)">BridgeMinds <span>Lab</span></span></a><a class="btn" data-register href="#" style="padding:10px 18px;font-size:.92rem;box-shadow:none">Register</a></div></nav>
+<nav><div class="wrap"><a class="logo" href="/" aria-label="BridgeMinds Lab home"><svg viewBox="2 10 96 58" aria-hidden="true"><path d="M8 62 A42 42 0 0 1 35.63 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><path d="M92 62 A42 42 0 0 0 64.37 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><circle cx="50" cy="19" r="6" fill="#1f6f6b"/><path d="M50 30 L77 40.5 L50 51 L23 40.5 Z" fill="#1f6f6b"/><path d="M35 45 L35 55 Q50 62.5 65 55 L65 45" fill="#1f6f6b"/><path d="M77 40.5 L77 55" stroke="#0f2a3c" stroke-width="2.4"/><circle cx="77" cy="57.5" r="3" fill="#0f2a3c"/></svg><span style="color:var(--ink)">BridgeMinds <span>Lab</span></span></a><a class="btn" data-register href="#" style="padding:10px 18px;font-size:.92rem;box-shadow:none">Register</a></div></nav>
 
 <header class="hero">
   <div class="wrap hero-grid">
@@ -365,7 +365,7 @@ src="https://www.facebook.com/tr?id=2831514833910806&ev=PageView&noscript=1"
 
 <footer>
   <div class="wrap">
-    <div><a class="logo" href="/" aria-label="BridgeMinds Lab home"><svg viewBox="2 10 96 58" aria-hidden="true"><path d="M8 62 A42 42 0 0 1 35.63 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><path d="M92 62 A42 42 0 0 0 64.37 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><circle cx="50" cy="19" r="6" fill="#2a6fdb"/><path d="M50 30 L77 40.5 L50 51 L23 40.5 Z" fill="#2a6fdb"/><path d="M35 45 L35 55 Q50 62.5 65 55 L65 45" fill="#2a6fdb"/><path d="M77 40.5 L77 55" stroke="#0f2a3c" stroke-width="2.4"/><circle cx="77" cy="57.5" r="3" fill="#0f2a3c"/></svg><span>BridgeMinds <span>Lab</span></span></a><div>Independent study-abroad, academic and career guidance.</div><div style="margin-top:6px">© 2026 BridgeMinds Lab. All rights reserved.</div></div>
+    <div><a class="logo" href="/" aria-label="BridgeMinds Lab home"><svg viewBox="2 10 96 58" aria-hidden="true"><path d="M8 62 A42 42 0 0 1 35.63 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><path d="M92 62 A42 42 0 0 0 64.37 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><circle cx="50" cy="19" r="6" fill="#1f6f6b"/><path d="M50 30 L77 40.5 L50 51 L23 40.5 Z" fill="#1f6f6b"/><path d="M35 45 L35 55 Q50 62.5 65 55 L65 45" fill="#1f6f6b"/><path d="M77 40.5 L77 55" stroke="#0f2a3c" stroke-width="2.4"/><circle cx="77" cy="57.5" r="3" fill="#0f2a3c"/></svg><span>BridgeMinds <span>Lab</span></span></a><div>Independent study-abroad, academic and career guidance.</div><div style="margin-top:6px">© 2026 BridgeMinds Lab. All rights reserved.</div></div>
     <div><a href="/">bridgemindslab.com</a> · <a href="https://wa.me/918858869624">WhatsApp</a> · <a href="mailto:bridgemindslab@gmail.com">Email</a> · <a href="https://www.instagram.com/bridgemindslab/">Instagram</a> · <a href="https://www.linkedin.com/company/bridgeminds-lab/">LinkedIn</a>
       <div style="margin-top:6px;max-width:420px">Admission outcomes depend on each applicant's profile. The workshop offers guidance and does not guarantee an admit or scholarship.</div></div>
   </div>
