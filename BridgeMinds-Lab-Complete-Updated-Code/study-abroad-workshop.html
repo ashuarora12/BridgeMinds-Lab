@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Abroad Workshop · Sun, 27 Dec · BridgeMinds Lab</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Study Abroad Workshop · Sun, 27 Dec · BridgeMinds Lab">
+<meta property="og:image" content="https://bridgemindslab.com/images/workshop-poster-dec27.jpg?v=2">
+<meta name="description" content="A live online workshop on planning your Master's abroad, with Ashu Arora (Johns Hopkins SAIS) and Vaishali Srivastava (LSE). Sunday, 27 December.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#1f6f6b; --blue-d:#175652; --blue-soft:#e4f1ef; --yellow:#f4c76a; --pink:#f0c7ae;
+    --ink:#0f2a3c; --muted:#5a6178; --line:#e4e2da; --bg:#fbf8f2; --green:#12a150;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.08;letter-spacing:-.03em;font-weight:800}
+  h1{font-size:clamp(2.5rem,6.2vw,4.6rem)}
+  h2{font-size:clamp(2rem,4.2vw,3.1rem);margin-bottom:14px}
+  h3{font-size:1.25rem}
+  .mark{background:var(--yellow);padding:0 .15em;border-radius:.2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+  .blue{color:var(--blue)}
+  .chip{display:inline-flex;align-items:center;gap:8px;background:var(--blue-soft);color:var(--blue);font-weight:700;font-size:.85rem;padding:8px 16px;border-radius:999px;margin-bottom:18px}
+  section{padding:88px 0}
+  .center{text-align:center}
+  .lead{font-size:1.15rem;color:var(--muted);max-width:640px}
+  .center .lead{margin:0 auto}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--blue);color:#fff;font-weight:800;font-size:1.08rem;text-decoration:none;padding:18px 34px;border-radius:14px;transition:transform .15s,background .15s;box-shadow:0 10px 24px rgba(31,111,107,.28)}
+  .btn:hover{background:var(--blue-d);transform:translateY(-2px)}
+  .btn.y{background:var(--yellow);color:var(--ink);box-shadow:0 10px 24px rgba(244,199,106,.35)}
+  .btn.full{width:100%}
+  .arrow{display:inline-block;transition:transform .15s}
+  .btn:hover .arrow{transform:translateX(4px)}
+
+  .topbar{background:var(--ink);color:#fff;text-align:center;font-size:.9rem;font-weight:600;padding:10px 16px}
+  .topbar b{color:var(--yellow)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
+  .logo{font-weight:800;font-size:1.25rem}
+  .logo span{color:var(--blue)}
+
+  /* hero: left text, right registration */
+  .hero{padding:36px 0 80px;position:relative;background:linear-gradient(180deg,#fbf8f2 0%,var(--blue-soft) 100%)}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);grid-template-areas:"text ticket" "hosts ticket";gap:0 56px;align-items:center}
+  .hero-text{grid-area:text;align-self:end}.hosts-wrap{grid-area:hosts;align-self:start}.hero .ticket{grid-area:ticket}
+  .hero h1{font-size:clamp(2.3rem,4.6vw,3.9rem)}
+  .hero .lead{margin:20px 0 26px}
+  .facts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+  .facts > span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:700;font-size:.88rem}
+  .hosts{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px}
+  .host{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px 14px 10px 10px}
+  .host img{width:64px;height:64px;border-radius:14px;object-fit:cover;flex:0 0 64px}
+  .host.a img{background:var(--yellow)} .host.b img{background:var(--pink)}
+  .host b{display:block;font-size:.98rem;line-height:1.2}
+  .host small{color:var(--muted);font-weight:600;font-size:.8rem;line-height:1.3;display:block}
+  .hosts-label{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .hero .ticket{position:relative;padding:30px;border:2px solid var(--blue)}
+  .ticket-head{font-size:1.35rem;font-weight:800;letter-spacing:-.02em;margin:14px 0 2px}
+  .ticket .btn{white-space:nowrap;padding-left:18px;padding-right:18px}
+  .ribbon{position:absolute;top:-14px;right:24px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:.8rem;padding:6px 14px;border-radius:999px}
+  .ticket{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:0 24px 60px rgba(11,16,32,.12);text-align:left}
+  .ticket .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .ticket .live{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.82rem;color:#e03a3a}
+  .dot{width:8px;height:8px;border-radius:50%;background:#e03a3a;animation:pulse 1.5s infinite}
+  @keyframes pulse{50%{opacity:.3}}
+  .price{font-size:3rem;font-weight:800;letter-spacing:-.04em;line-height:1;margin:14px 0 4px}
+  .price s{font-size:1.2rem;color:var(--muted);font-weight:600;margin-left:6px}
+  .meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0;font-size:.9rem;font-weight:600}
+  .meta span{background:var(--blue-soft);border-radius:10px;padding:8px 10px}
+  .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:16px;text-align:center}
+  .cd div{background:var(--ink);color:#fff;border-radius:12px;padding:8px 0}
+  .cd b{display:block;font-size:1.35rem;line-height:1.1}
+  .cd small{font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+  .cd-label{font-size:.8rem;font-weight:700;color:var(--muted);margin-bottom:8px}
+  .micro{font-size:.8rem;color:var(--muted);text-align:center;margin-top:10px}
+
+  /* logos strip */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0}
+  .strip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 44px}
+  .strip p{font-size:.85rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+  .strip b{font-size:1.15rem;color:#3b4157;font-weight:800;letter-spacing:-.01em}
+
+  /* before after */
+  .ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:46px;text-align:left}
+  .col{border-radius:26px;padding:32px}
+  .col.before{background:#f5f6f9}
+  .col.after{background:var(--ink);color:#fff}
+  .col h3{display:flex;align-items:center;gap:10px;margin-bottom:18px;font-size:1.35rem}
+  .col ul{list-style:none;display:grid;gap:14px}
+  .col li{display:flex;gap:12px;font-weight:500}
+  .col li i{flex:0 0 26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:.8rem;font-weight:800}
+  .before li i{background:#ffe1e1;color:#d33}
+  .after li i{background:var(--yellow);color:var(--ink)}
+  .before li{color:var(--muted)}
+
+  /* bento */
+  .soft{background:var(--blue-soft)}
+  .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:46px}
+  .tile{background:#fff;border-radius:26px;padding:28px;position:relative;overflow:hidden}
+  .tile .em{width:54px;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:18px}
+  .tile p{color:var(--muted);margin-top:8px}
+  .t1{grid-column:span 3}.t2{grid-column:span 3}.t3{grid-column:span 2}.t4{grid-column:span 2}.t5{grid-column:span 2;background:var(--ink);color:#fff}
+  .t5 p{color:#b5bbd0}
+  .t1 .em{background:#fdf0d3}.t2 .em{background:#fbe6da}.t3 .em{background:#e2f6ea}.t4 .em{background:#e4f1ef}.t5 .em{background:var(--yellow)}
+  .num{position:absolute;top:22px;right:26px;font-weight:800;font-size:2.6rem;color:#eef3f2;letter-spacing:-.05em}
+  .t5 .num{color:#1d3d52}
+
+  /* speakers */
+  .sp{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
+  .spk{border:1px solid var(--line);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:42% 1fr}
+  .spk img{width:100%;height:100%;object-fit:cover;min-height:280px;background:var(--blue-soft)}
+  .spk .in{padding:26px}
+  .spk .role{color:var(--blue);font-weight:700;font-size:.9rem;margin:4px 0 12px}
+  .spk p{color:var(--muted);font-size:.95rem}
+  .badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .badges span{font-size:.76rem;font-weight:700;background:var(--blue-soft);color:var(--blue);padding:5px 10px;border-radius:999px}
+
+  /* who */
+  .who{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
+  .who span{border:2px solid var(--ink);border-radius:999px;padding:12px 20px;font-weight:700;background:#fff}
+  .who span:nth-child(3n+1){background:var(--yellow);border-color:var(--yellow)}
+  .who span:nth-child(3n+2){background:var(--blue-soft);border-color:var(--blue-soft)}
+  .indep{margin:40px auto 0;max-width:720px;display:flex;gap:18px;align-items:center;background:#f5f6f9;border-radius:22px;padding:20px 24px;text-align:left}
+  .indep .ic{font-size:2rem}
+
+  /* faq */
+  details{border-bottom:1px solid var(--line);padding:20px 4px}
+  summary{cursor:pointer;font-weight:700;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";width:30px;height:30px;flex:0 0 30px;border-radius:50%;background:var(--blue-soft);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:1.2rem;transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin-top:10px;color:var(--muted)}
+
+  /* final */
+  .final-box{background:var(--ink);color:#fff;border-radius:36px;padding:64px 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+  .final-box h2{color:#fff}
+  .final-box .lead{color:#cfe6e2}
+  .final-box ul{list-style:none;margin-top:22px;display:grid;gap:10px;font-weight:600}
+  .final-box li::before{content:"✓";display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--yellow);color:var(--ink);align-items:center;justify-content:center;font-size:.8rem;font-weight:800;margin-right:10px}
+  .final-box .ticket{color:var(--ink)}
+
+  footer{padding:40px 0 120px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  footer a{text-decoration:none;font-weight:600;color:var(--ink)}
+
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fbf8f2;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(11,16,32,.08);padding:12px 0;transform:translateY(110%);transition:transform .3s}
+  .sticky.show{transform:none}
+  .sticky .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .sticky .t{font-weight:800;font-size:.95rem;line-height:1.3}
+  .sticky .t small{display:block;color:var(--muted);font-weight:600}
+  .sticky .btn{padding:13px 22px;font-size:.98rem;white-space:nowrap;flex:0 0 auto}
+
+  @media (max-width:900px){
+    section{padding:60px 0}
+    .hero-grid{grid-template-columns:1fr;grid-template-areas:"text" "ticket" "hosts";gap:30px}
+    .hosts{grid-template-columns:1fr}
+    .hero .ticket{padding:24px}
+    .ba,.sp,.final-box{grid-template-columns:1fr}
+    .bento{grid-template-columns:1fr}
+    .t1,.t2,.t3,.t4,.t5{grid-column:auto}
+    .spk{grid-template-columns:1fr}
+    .spk img{min-height:0;aspect-ratio:1/1}
+    .final-box{padding:40px 22px;border-radius:28px}
+  }
+  .logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+  .logo svg{height:34px;width:auto;flex:none}
+  .pay{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:4px}
+  .pay form{min-height:46px}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2831514833910806');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2831514833910806&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<div class="topbar">🎓 Live online · Sunday, 27 December · <b>Seats at <span data-price></span></b> · Limited seats</div>
+<nav><div class="wrap"><a class="logo" href="/" aria-label="BridgeMinds Lab home"><svg viewBox="2 10 96 58" aria-hidden="true"><path d="M8 62 A42 42 0 0 1 35.63 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><path d="M92 62 A42 42 0 0 0 64.37 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><circle cx="50" cy="19" r="6" fill="#1f6f6b"/><path d="M50 30 L77 40.5 L50 51 L23 40.5 Z" fill="#1f6f6b"/><path d="M35 45 L35 55 Q50 62.5 65 55 L65 45" fill="#1f6f6b"/><path d="M77 40.5 L77 55" stroke="#0f2a3c" stroke-width="2.4"/><circle cx="77" cy="57.5" r="3" fill="#0f2a3c"/></svg><span style="color:var(--ink)">BridgeMinds <span>Lab</span></span></a><a class="btn" data-register href="#" style="padding:10px 18px;font-size:.92rem;box-shadow:none">Register</a></div></nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="chip">✈ Study Abroad Workshop · Live on 27 Dec</span>
+      <h1>Go from <span class="blue">"where do I start?"</span> to a <span class="mark">clear plan</span> for your Master's abroad</h1>
+      <p class="lead">Countries, courses, scholarships, your SOP and your timeline, in one live session with alumni of Johns Hopkins SAIS and the London School of Economics.</p>
+      <div class="facts"><span>📅 Sun, 27 Dec</span><span>⏰ <span data-time></span></span><span>💻 Live online</span><span>🎤 Live Q&amp;A</span></div>
+    </div>
+    <div class="hosts-wrap">
+      <div class="hosts-label">Your speakers</div>
+      <div class="hosts">
+        <div class="host a"><img src="images/ashu-arora.jpg" alt="Ashu Arora"><div><b>Ashu Arora</b><small>Founder · Johns Hopkins SAIS</small></div></div>
+        <div class="host b"><img src="images/vaishali-srivastava.jpg" alt="Vaishali Srivastava"><div><b>Vaishali Srivastava</b><small>Consultant · London School of Economics</small></div></div>
+      </div>
+    </div>
+    <div class="ticket">
+      <span class="ribbon">Limited seats</span>
+      <div class="row"><span class="live"><span class="dot"></span> LIVE ONLINE</span><span style="font-weight:700;font-size:.85rem;color:var(--muted)">Sun, 27 Dec · <span data-time></span></span></div>
+      <div class="ticket-head">Register for the workshop</div>
+      <div style="color:var(--muted);font-size:.92rem;font-weight:600">One seat · full live session + Q&amp;A</div>
+      <div class="price"><span data-price></span><s data-mrp></s></div>
+      <div class="meta"><span>🌍 Shortlisting</span><span>💰 Scholarships</span><span>📝 SOP &amp; timeline</span><span>🚫 Common mistakes</span></div>
+      <div class="cd-label">⏳ Registration closes in</div>
+      <div class="cd" data-countdown><div><b data-d>00</b><small>Days</small></div><div><b data-h>00</b><small>Hrs</small></div><div><b data-m>00</b><small>Min</small></div><div><b data-s>00</b><small>Sec</small></div></div>
+      <a class="btn full" data-register href="#">Register now for <span data-price></span> <span class="arrow">→</span></a>
+      <p class="micro">🔒 Secure payment via Razorpay · Joining link sent after you register</p>
+    </div>
+  </div>
+</header>
+
+<div class="strip"><div class="wrap">
+  <p>Your speakers' background</p>
+  <b>Johns Hopkins SAIS</b><b>London School of Economics</b><b>World Bank research</b><b>IIM Ahmedabad</b>
+</div></div>
+
+<section>
+  <div class="wrap center">
+    <span class="chip">The difference one session makes</span>
+    <h2>Stop guessing. <span class="blue">Start planning.</span></h2>
+    <div class="ba">
+      <div class="col before">
+        <h3>😵 Right now</h3>
+        <ul>
+          <li><i>✕</i>40 open tabs comparing the UK, US, Germany and Canada</li>
+          <li><i>✕</i>No idea which scholarships you can actually get</li>
+          <li><i>✕</i>A blank SOP and a deadline getting closer</li>
+          <li><i>✕</i>Advice from agents who may be paid by universities</li>
+          <li><i>✕</i>Worried one small mistake will cost you an admit</li>
+        </ul>
+      </div>
+      <div class="col after">
+        <h3>🚀 After 27 December</h3>
+        <ul>
+          <li><i>✓</i>A way to shortlist countries and courses for your profile</li>
+          <li><i>✓</i>A plan for funding and where to look for scholarships</li>
+          <li><i>✓</i>A month-by-month timeline for your SOP and documents</li>
+          <li><i>✓</i>Independent advice: no university commissions</li>
+          <li><i>✓</i>The common mistakes, and how to avoid them</li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin-top:40px"><a class="btn" data-register href="#">I want the plan <span class="arrow">→</span></a></div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <div class="center">
+      <span class="chip" style="background:#fff">Inside the workshop</span>
+      <h2>What you'll learn on <span class="mark">27 December</span></h2>
+      <p class="lead">Practical, profile-first guidance you can act on the same week.</p>
+    </div>
+    <div class="bento">
+      <div class="tile t1"><span class="num">01</span><div class="em">🌍</div><h3>Shortlist the right countries &amp; programmes</h3><p>Match courses to your profile, goals and budget, instead of chasing rankings alone.</p></div>
+      <div class="tile t2"><span class="num">02</span><div class="em">💰</div><h3>Plan funding &amp; find scholarships</h3><p>Understand the real cost of a degree and where to look for funding.</p></div>
+      <div class="tile t3"><span class="num">03</span><div class="em">🗓️</div><h3>Build your timeline</h3><p>SOP, profile and documents, month by month.</p></div>
+      <div class="tile t4"><span class="num">04</span><div class="em">🚫</div><h3>Avoid common mistakes</h3><p>The errors applicants repeat, and how to steer clear.</p></div>
+      <div class="tile t5"><span class="num">Q&amp;A</span><div class="em">🎤</div><h3>Live Q&amp;A</h3><p>Ask the speakers your own questions about your profile.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="center">
+      <span class="chip">Meet your speakers</span>
+      <h2>Learn from people who've <span class="blue">done it</span></h2>
+      <p class="lead">Both studied abroad at two of the world's best-known schools for economics and policy.</p>
+    </div>
+    <div class="sp">
+      <div class="spk">
+        <img src="images/ashu-arora.jpg" alt="Ashu Arora">
+        <div class="in">
+          <h3>Ashu Arora</h3>
+          <div class="role">Founder, BridgeMinds Lab</div>
+          <p>An economist with a Master's in International Economics and Finance from Johns Hopkins SAIS. Works on labour migration, skills and employment research with a World Bank economist; earlier did economics research at IIM Ahmedabad.</p>
+          <div class="badges"><span>Johns Hopkins SAIS</span><span>World Bank</span><span>IIM Ahmedabad</span></div>
+        </div>
+      </div>
+      <div class="spk">
+        <img src="images/vaishali-srivastava.jpg" alt="Vaishali Srivastava">
+        <div class="in">
+          <h3>Vaishali Srivastava</h3>
+          <div class="role">Consultant, BridgeMinds Lab</div>
+          <p>MSc in Environmental Economics and Climate Change from the London School of Economics, with experience in policy research at IIM Ahmedabad and sustainability projects at CATCH Foundation.</p>
+          <div class="badges"><span>London School of Economics</span><span>IIM Ahmedabad</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap center">
+    <span class="chip">Is this for you?</span>
+    <h2>Made for you if you're…</h2>
+    <div class="who">
+      <span>Planning a Master's abroad</span><span>In final year of college</span><span>A recent graduate</span>
+      <span>A working professional</span><span>Hunting for scholarships</span><span>Stuck on your SOP</span>
+      <span>A parent helping your child</span>
+    </div>
+    <div class="indep"><div class="ic">🧭</div><div><b>Independent advice, always.</b><br><span style="color:var(--muted)">BridgeMinds Lab takes no university commissions, so every suggestion is about your profile and goals.</span></div></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap" style="max-width:800px">
+    <div class="center"><span class="chip">FAQ</span><h2>Quick answers</h2></div>
+    <div style="margin-top:20px">
+      <details><summary>When is the workshop?</summary><p>Sunday, 27 December 2026, at <span data-time></span>. It's live and online, so you can join from anywhere.</p></details>
+      <details><summary>How do I join?</summary><p>Register and pay securely through Razorpay. The joining details are sent to you after you register.</p></details>
+      <details><summary>I haven't picked a country or course yet. Should I join?</summary><p>Yes. Shortlisting countries and programmes for your profile is the first thing we cover.</p></details>
+      <details><summary>Can I ask about my own profile?</summary><p>Yes. The live Q&amp;A is for your own questions to the speakers.</p></details>
+      <details><summary>Will I be pushed to buy something?</summary><p>No. The workshop stands on its own. If you later want one-to-one help, BridgeMinds Lab's first consultation is free, with no commitment.</p></details>
+      <details><summary>Who do I contact with other questions?</summary><p>WhatsApp <a href="https://wa.me/918858869624">+91 88588 69624</a> or email <a href="mailto:bridgemindslab@gmail.com">bridgemindslab@gmail.com</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0" id="register">
+  <div class="wrap">
+    <div class="final-box">
+      <div>
+        <span class="chip" style="background:rgba(255,255,255,.15);color:#fff">Sunday, 27 December · Live online</span>
+        <h2>Your Master's abroad starts with <span class="mark" style="color:var(--ink)">one seat</span></h2>
+        <p class="lead">One session. A clear plan. Your own questions answered.</p>
+        <ul>
+          <li>Live session, not a recording</li>
+          <li>Live Q&amp;A with both speakers</li>
+          <li>Independent: no university commissions</li>
+          <li>Secure payment via Razorpay</li>
+        </ul>
+      </div>
+      <div class="ticket">
+        <div class="row"><span class="live"><span class="dot"></span> LIVE ONLINE</span><span style="font-weight:700;font-size:.85rem;color:var(--muted)">Sun, 27 Dec</span></div>
+        <div class="price"><span data-price></span><s data-mrp></s></div>
+        <div class="meta"><span>⏰ <span data-time></span></span><span>🎤 Live Q&amp;A</span></div>
+        <div class="cd-label">⏳ Registration closes in</div>
+        <div class="cd" data-countdown><div><b data-d>00</b><small>Days</small></div><div><b data-h>00</b><small>Hrs</small></div><div><b data-m>00</b><small>Min</small></div><div><b data-s>00</b><small>Sec</small></div></div>
+        <div class="pay"><form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_U6OpreOuiKWOVp" async> </script></form><p class="micro" style="margin-top:0">🔒 Secure payment via Razorpay</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="/" aria-label="BridgeMinds Lab home"><svg viewBox="2 10 96 58" aria-hidden="true"><path d="M8 62 A42 42 0 0 1 35.63 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><path d="M92 62 A42 42 0 0 0 64.37 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><circle cx="50" cy="19" r="6" fill="#1f6f6b"/><path d="M50 30 L77 40.5 L50 51 L23 40.5 Z" fill="#1f6f6b"/><path d="M35 45 L35 55 Q50 62.5 65 55 L65 45" fill="#1f6f6b"/><path d="M77 40.5 L77 55" stroke="#0f2a3c" stroke-width="2.4"/><circle cx="77" cy="57.5" r="3" fill="#0f2a3c"/></svg><span>BridgeMinds <span>Lab</span></span></a><div>Independent study-abroad, academic and career guidance.</div><div style="margin-top:6px">© 2026 BridgeMinds Lab. All rights reserved.</div></div>
+    <div><a href="/">bridgemindslab.com</a> · <a href="https://wa.me/918858869624">WhatsApp</a> · <a href="mailto:bridgemindslab@gmail.com">Email</a> · <a href="https://www.instagram.com/bridgemindslab/">Instagram</a> · <a href="https://www.linkedin.com/company/bridgeminds-lab/">LinkedIn</a>
+      <div style="margin-top:6px;max-width:420px">Admission outcomes depend on each applicant's profile. The workshop offers guidance and does not guarantee an admit or scholarship.</div></div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><div class="wrap">
+  <div class="t">Study Abroad Workshop<small>Sun, 27 Dec · <span data-price></span> · Live</small></div>
+  <a class="btn" data-register href="#">Register <span class="arrow">→</span></a>
+</div></div>
+
+<script>
+  /* ===================== CONFIG: fill these in ===================== */
+  const CONFIG = {
+    price: "₹249",
+    mrp: "",                               // optional real "normal" price, shown struck through
+    time: "11:00 AM IST",                  // TODO: confirm start time
+    startISO: "2026-12-27T11:00:00+05:30", // countdown target: keep in step with `time`
+    registerUrl: "#register"               // TODO: paste the Razorpay payment page link
+  };
+  /* ================================================================= */
+  document.querySelectorAll("[data-price]").forEach(e=>e.textContent=CONFIG.price);
+  document.querySelectorAll("[data-mrp]").forEach(e=>{e.textContent=CONFIG.mrp; if(!CONFIG.mrp) e.remove();});
+  document.querySelectorAll("[data-time]").forEach(e=>e.textContent=CONFIG.time);
+  document.querySelectorAll("[data-register]").forEach(a=>{
+    a.href=CONFIG.registerUrl;
+    if(/^https?:/.test(CONFIG.registerUrl)&&location.search){const u=new URL(CONFIG.registerUrl);new URLSearchParams(location.search).forEach((v,k)=>u.searchParams.set(k,v));a.href=u;}
+  });
+  const target=new Date(CONFIG.startISO).getTime(), pad=n=>String(n).padStart(2,"0");
+  function tick(){const t=Math.max(0,target-Date.now())/1000;
+    document.querySelectorAll("[data-countdown]").forEach(c=>{
+      c.querySelector("[data-d]").textContent=pad(Math.floor(t/86400));c.querySelector("[data-h]").textContent=pad(Math.floor(t%86400/3600));
+      c.querySelector("[data-m]").textContent=pad(Math.floor(t%3600/60));c.querySelector("[data-s]").textContent=pad(Math.floor(t%60));});}
+  tick();setInterval(tick,1000);
+  const sticky=document.getElementById("sticky"),hero=document.querySelector(".hero"),fin=document.getElementById("register");
+  function onScroll(){sticky.classList.toggle("show",hero.getBoundingClientRect().bottom<0&&fin.getBoundingClientRect().top>innerHeight*.6);}
+  addEventListener("scroll",onScroll,{passive:true});onScroll();
+</script>
+</body>
+</html>
