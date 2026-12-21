@@ -10,7 +10,7 @@
 <meta name="description" content="A live online workshop on planning your Master's abroad, with Ashu Arora (Johns Hopkins SAIS) and Vaishali Srivastava (LSE). Sunday, 27 December.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500&family=Newsreader:opsz,wght@6..72,500&family=DM+Sans:wght@600&display=swap" rel="stylesheet">
 <style>
   :root{
     --blue:#1f6f6b; --blue-d:#175652; --blue-soft:#e4f1ef; --yellow:#f4c76a; --pink:#f0c7ae;
@@ -174,6 +174,28 @@
   .logo svg{height:34px;width:auto;flex:none}
   .pay{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:4px}
   .pay form{min-height:46px}
+
+  /* Site header (same as the rest of bridgemindslab.com) */
+  .site-header{background:#0f2a3c;position:relative;z-index:40}
+  .site-header .wrap.nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}
+  .site-header .brand.bm{display:flex;align-items:center;gap:8px;line-height:1;text-decoration:none;padding:7px 2px;border-top:1px solid #93c5fd;border-bottom:1px solid #93c5fd}
+  .site-header .bm-mark{height:44px;width:auto;flex:none}
+  .site-header .bm-wm{display:inline-flex;flex-direction:column;align-items:stretch}
+  .site-header .bm-wm b{display:block;font:500 22px/1 'Newsreader',Georgia,serif;color:#fff;letter-spacing:-.005em}
+  .site-header .bm-wm span{display:flex;align-items:center;gap:6px;margin-top:5px;font:600 9px/1 'DM Sans',sans-serif;letter-spacing:.42em;padding-left:.42em;color:#93c5fd}
+  .site-header .bm-wm span:before,.site-header .bm-wm span:after{content:"";flex:1;height:1px;background:currentColor;opacity:.8}
+  .site-header .nav-links{display:flex;align-items:center;gap:clamp(16px,2.6vw,40px)}
+  .site-header .nav-links a{font-family:'Playfair Display',serif;font-size:15px;color:#e3ecf5;text-decoration:none;white-space:nowrap;position:relative}
+  .site-header .nav-links a:hover,.site-header .nav-links a.active{color:#fff}
+  .site-header .nav-links a.active:not(.nav-cta):after{content:'';position:absolute;left:0;right:0;bottom:-6px;border-bottom:2px solid #93c5fd}
+  .site-header .nav-links .nav-cta{background:#93c5fd;color:#0f2a3c;padding:10px 20px;border-radius:6px}
+  .site-header .menu-toggle{display:none;background:none;border:0;font-size:26px;color:#fff;cursor:pointer}
+  @media (max-width:900px){
+    .site-header .menu-toggle{display:block}
+    .site-header .nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:#0f2a3c;flex-direction:column;align-items:center;gap:20px;padding:22px 20px 26px;border-top:1px solid #1f3d52}
+    .site-header .nav-links.open{display:flex}
+    .site-header .nav-links a{font-size:18px}
+  }
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -196,7 +218,13 @@ src="https://www.facebook.com/tr?id=2831514833910806&ev=PageView&noscript=1"
 <body>
 
 <div class="topbar">🎓 Live online · Sunday, 27 December · <b>Seats at <span data-price></span></b> · Limited seats</div>
-<nav><div class="wrap"><a class="logo" href="/" aria-label="BridgeMinds Lab home"><svg viewBox="2 10 96 58" aria-hidden="true"><path d="M8 62 A42 42 0 0 1 35.63 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><path d="M92 62 A42 42 0 0 0 64.37 22.53" fill="none" stroke="#0f2a3c" stroke-width="7.5" stroke-linecap="round"/><circle cx="50" cy="19" r="6" fill="#1f6f6b"/><path d="M50 30 L77 40.5 L50 51 L23 40.5 Z" fill="#1f6f6b"/><path d="M35 45 L35 55 Q50 62.5 65 55 L65 45" fill="#1f6f6b"/><path d="M77 40.5 L77 55" stroke="#0f2a3c" stroke-width="2.4"/><circle cx="77" cy="57.5" r="3" fill="#0f2a3c"/></svg><span style="color:var(--ink)">BridgeMinds <span>Lab</span></span></a><a class="btn" data-register href="#" style="padding:10px 18px;font-size:.92rem;box-shadow:none">Register</a></div></nav>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand home-brand bm" href="/" aria-label="BridgeMinds Lab home"><svg class="bm-mark" viewBox="2 10 96 58" aria-hidden="true"><path d="M8 62 A42 42 0 0 1 35.63 22.53" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/><path d="M92 62 A42 42 0 0 0 64.37 22.53" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/><circle cx="50" cy="19" r="6" fill="#93c5fd"/><path d="M50 30 L77 40.5 L50 51 L23 40.5 Z" fill="#93c5fd"/><path d="M35 45 L35 55 Q50 62.5 65 55 L65 45" fill="#93c5fd"/><path d="M77 40.5 L77 55" stroke="#fff" stroke-width="2.4"/><circle cx="77" cy="57.5" r="3" fill="#fff"/></svg><span class="bm-wm"><b>BridgeMinds</b><span>LAB</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation"><a href="/">Home</a><a href="/#about">About</a><a href="/services">Services</a><a href="/services#pricing">Pricing</a><a href="/team">Team</a><a href="/stories">Stories</a><a class="active" aria-current="page" href="/workshop">Workshop</a><a class="nav-cta" href="/contact">Get in Touch <span aria-hidden="true">→</span></a></nav>
+  </div>
+</header>
 
 <header class="hero">
   <div class="wrap hero-grid">
@@ -402,6 +430,10 @@ src="https://www.facebook.com/tr?id=2831514833910806&ev=PageView&noscript=1"
   const sticky=document.getElementById("sticky"),hero=document.querySelector(".hero"),fin=document.getElementById("register");
   function onScroll(){sticky.classList.toggle("show",hero.getBoundingClientRect().bottom<0&&fin.getBoundingClientRect().top>innerHeight*.6);}
   addEventListener("scroll",onScroll,{passive:true});onScroll();
+</script>
+<script>
+  (function(){var t=document.querySelector('.menu-toggle'),n=document.querySelector('.nav-links');if(!t||!n)return;
+  t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',String(o));t.textContent=o?'×':'☰';});})();
 </script>
 </body>
 </html>
