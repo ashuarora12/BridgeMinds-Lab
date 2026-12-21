@@ -1,4 +1,11 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/study-abroad-workshop",
+      "destination": "/workshop",
+      "permanent": false
+    }
+  ]
 }
